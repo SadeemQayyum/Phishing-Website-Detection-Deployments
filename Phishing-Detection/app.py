@@ -6,6 +6,8 @@ import numpy as np
 import streamlit as st
 import tensorflow as tf
 from PIL import Image
+import os
+os.environ["USE_TF"] = "0"
 from sentence_transformers import SentenceTransformer
 from tensorflow.keras.applications import ResNet50
 from tensorflow.keras.applications.resnet50 import preprocess_input
