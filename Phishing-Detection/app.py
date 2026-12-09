@@ -35,7 +35,7 @@ SECTOR_NAMES = {
 
 # This is the selective-classification threshold used in Notebook 05.
 # It is NOT an OOD detector and must be validated before making OOD claims.
-SECTOR_CONFIDENCE_THRESHOLD = 0.85
+
 
 
 st.set_page_config(
@@ -52,8 +52,7 @@ st.write(
 
 st.info(
     "For the most meaningful multimodal result, provide inputs from the same website. "
-    "This initial deployment uses the trained classifiers and their training-time "
-    "feature extractors. Unsupported-input/OOD rejection is not yet implemented."
+
 )
 
 
@@ -305,11 +304,7 @@ if analyze:
                     for i in range(4)
                 })
 
-        st.caption(
-            "Research prototype: model confidence is not a guarantee. "
-            "This app does not currently provide validated OOD detection, "
-            "malware scanning, or a safety verdict for a website."
-        )
+
 
     except Exception as exc:
         st.error(f"Prediction could not be completed: {exc}")
