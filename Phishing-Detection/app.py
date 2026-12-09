@@ -33,6 +33,8 @@ SECTOR_NAMES = {
     3: "Other Phishing",
 }
 
+SECTOR_CONFIDENCE_THRESHOLD = 0.85
+
 # This is the selective-classification threshold used in Notebook 05.
 # It is NOT an OOD detector and must be validated before making OOD claims.
 
